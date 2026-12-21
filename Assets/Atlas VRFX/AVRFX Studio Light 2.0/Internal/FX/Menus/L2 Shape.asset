@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: L2 Shape
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: Soft Circle
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L2Shape
+    value: 0
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Hard Circle
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L2Shape
+    value: 0.1429
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Very Soft
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L2Shape
+    value: 0.2857
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Solid Square
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L2Shape
+    value: 0.4286
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Square
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L2Shape
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Window Pane
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L2Shape
+    value: 0.5714
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Dot Grid
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L2Shape
+    value: 0.7143
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Ring
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L2Shape
+    value: 0.8571
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

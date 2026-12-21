@@ -19,23 +19,331 @@ MonoBehaviour:
     saved: 1
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: EarR
     valueType: 2
     saved: 1
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: HairTuff
     valueType: 2
     saved: 1
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Muzzle
     valueType: 2
     saved: 1
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: FacialExpressionsDisabled
     valueType: 2
     saved: 1
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLFeatureToggle
+    valueType: 0
+    saved: 0
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLFloatX
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLFloatY
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCFaceBlendH
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCFaceBlendV
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLZoomRadial
+    valueType: 1
+    saved: 1
+    defaultValue: 0.38
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLExposureRadial
+    valueType: 1
+    saved: 1
+    defaultValue: 0.5
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLApertureRadial
+    valueType: 1
+    saved: 1
+    defaultValue: 0.25
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLFocusRadial
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLPeakingHueRadial
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLT_Enabled
+    valueType: 2
+    saved: 0
+    defaultValue: 0
+    networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLT_Zebra
+    valueType: 2
+    saved: 1
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLT_Thirds
+    valueType: 2
+    saved: 1
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLT_ElecLevel
+    valueType: 2
+    saved: 1
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLT_DirectStream
+    valueType: 2
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLT_Overlay
+    valueType: 2
+    saved: 0
+    defaultValue: 1
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLS_DoFMode
+    valueType: 0
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLS_ExpMode
+    valueType: 0
+    saved: 1
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLS_FocusMode
+    valueType: 0
+    saved: 1
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLS_ImageFilter
+    valueType: 0
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLS_TonemapFilter
+    valueType: 0
+    saved: 1
+    defaultValue: 4
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLS_SensorSize
+    valueType: 0
+    saved: 1
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLS_LensShape
+    valueType: 0
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLInt_WhiteBal
+    valueType: 1
+    saved: 0
+    defaultValue: 0.5
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLInt_QuickSelf
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLInt_LookAtMe
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLInt_DroneSpeed
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLInt_TrackSmooth
+    valueType: 1
+    saved: 1
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLInt_FocusH
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLInt_FocusV
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLInt_HudH
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
+  - name: VRCLInt_HudV
+    valueType: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0

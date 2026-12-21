@@ -1,0 +1,5 @@
+AVRFX Studio Light 2.0.0 (2026-09-04)
+atlasvrfx.gumroad.com
+
+Documentation: https://atlasvrfx.gumroad.com/docs
+Terms of Service: https://atlasvrfx.gumroad.com/terms

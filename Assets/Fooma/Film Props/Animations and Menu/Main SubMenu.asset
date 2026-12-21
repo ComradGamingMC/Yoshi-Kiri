@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: Main SubMenu
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: Lights
+    icon: {fileID: 2800000, guid: 7d8b6a49f99534143b0dee67cade6744, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: c98a473250db6eb4e9c6fd95888c5e45, type: 2}
+    subParameters: []
+    labels: []
+  - name: Camera
+    icon: {fileID: 2800000, guid: fd93256bf44ecf64b8a8baddc25fab9a, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: be07805091a36cf4999287d5cf3d3dc6, type: 2}
+    subParameters: []
+    labels: []
+  - name: Action
+    icon: {fileID: 2800000, guid: 7d232bb70ade0844698827b55fabb4a4, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: a67e725260f944e4685e1ceebdf21f4f, type: 2}
+    subParameters: []
+    labels: []

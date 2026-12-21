@@ -1,0 +1,31 @@
+Twitch Interaction Prefab and Particles by Fooma (@Foomaring / Fooma )
+Bit models by BlueWingRaven
+VRIntegration Bot GUI and Module by Killers0992
+Original toilet paper particle concept by Phasedragon
+Licensed under MIT 
+
+-------------------------------------------------------
+Prop Models
+"Fish" (https://sketchfab.com/3d-models/fish-5a2b7976ef5c44658de22e98bf381277) BY rkuhlf (https://sketchfab.com/rkuhlf)
+"Sport Balls Lowpoly" (https://sketchfab.com/3d-models/sport-balls-lowpoly-f9609d72423941e1959df2a9d3b46930) by l0wpoly (https://sketchfab.com/l0wpoly)
+"Heart Puzzle" (https://sketchfab.com/3d-models/heart-puzzle-e762b2d7de6749e79f54e0e6a0ff96be) Microsoft (https://sketchfab.com/Microsoft) 
+"Heart Emoji" (https://sketchfab.com/3d-models/heart-emoji-fbe5ef1d09cb408c9c6dcdd7c0b47d9b) by PriscilaSantiago (https://sketchfab.com/PriscilaSantiago)
+"Taco" (https://sketchfab.com/3d-models/taco-9c9d11d317814c2085da004146c4917c) by neutralize (https://sketchfab.com/neutralize)
+"Dog Treat" (https://sketchfab.com/3d-models/dog-treat-7555ca546cb841bea3489967c13bb6a7) by ehoang52 (https://sketchfab.com/ehoang52)
+"Bad Dog! - Bone" (https://sketchfab.com/3d-models/bad-dog-bone-b8a65be39d1d470a834c41a0673a373a) by Midas (https://sketchfab.com/Midas)
+"Sea Shell" (https://www.cgtrader.com/free-3d-models/various/various-models/sea-shell-pbr) by animatedheaven - Designs of eternity (https://www.cgtrader.com/animatedheaven)
+
+Sounds (Freesound.org)
+Kicking-the-ball by panskabubik
+Rubber Ball by pbimal
+Squish by egomassive
+Tomato-Squish by honorhunter
+Woodsnap by zimbot
+basket Ball Bounce by booay
+Ball Impact by galbenshire
+Golf ball on mat by nahlotgrohiik
+Ball hit ground by breviceps
+Soccer ball hit ground by volivieri
+
+Licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+--------------------------------------------------------

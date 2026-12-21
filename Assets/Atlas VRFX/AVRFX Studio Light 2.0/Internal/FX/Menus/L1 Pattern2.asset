@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: L1 Pattern2
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: Disco
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L1Pattern
+    value: 0.6
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Lightning
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L1Pattern
+    value: 0.7
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Fireplace
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L1Pattern
+    value: 0.8
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: TV Glow
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L1Pattern
+    value: 0.9
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Aurora
+    icon: {fileID: 2800000, guid: daef9d5e8c61bb51a25b3daa3825fa69, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L1Pattern
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <b>Speed</b>
+    icon: {fileID: 2800000, guid: 5f29c26274cb87a0c5689c6dc97fab63, type: 3}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: AVRFX/L1Speed
+    labels: []

@@ -1,0 +1,882 @@
+{
+  "IsEnabled": true,
+  "Commands": {
+    "ragdoll": {
+      "CanNormalViewerExecute": false,
+      "CanSubscriberExecute": false,
+      "SubcriberMinimumMonths": 0,
+      "CanModeratorExecute": false,
+      "CanStreamerExecute": true,
+      "CanVipExecute": false,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/Ragdoll.Menu",
+            "Duration": 7.0,
+            "DefaultValue": 0,
+            "TargetValue": 1
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/Ragdoll",
+            "Duration": 7.0,
+            "DefaultValue": 0,
+            "TargetValue": 4
+          }
+        ]
+      }
+    },
+    "bits": {
+      "CanNormalViewerExecute": false,
+      "CanSubscriberExecute": false,
+      "SubcriberMinimumMonths": 0,
+      "CanModeratorExecute": false,
+      "CanStreamerExecute": true,
+      "CanVipExecute": false,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": true,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 14
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 15
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 16
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 17
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 18
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 19
+          }
+        ]
+      }
+    },
+    "throw": {
+      "CanNormalViewerExecute": false,
+      "CanSubscriberExecute": false,
+      "SubcriberMinimumMonths": 0,
+      "CanModeratorExecute": false,
+      "CanStreamerExecute": true,
+      "CanVipExecute": false,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": true,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 1
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 2
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 3
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 4
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 5
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 6
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 7
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 8
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 9
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 10
+          }
+        ]
+      }
+    },
+    "movement": {
+      "CanNormalViewerExecute": false,
+      "CanSubscriberExecute": false,
+      "SubcriberMinimumMonths": 0,
+      "CanModeratorExecute": false,
+      "CanStreamerExecute": true,
+      "CanVipExecute": false,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": true,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/input/MoveForward",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 1
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/input/LookHorizontal",
+            "Duration": 1.0,
+            "DefaultValue": 0.0,
+            "TargetValue": 1.0
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/input/LookHorizontal",
+            "Duration": 1.0,
+            "DefaultValue": 0.0,
+            "TargetValue": 3.0
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/input/LookHorizontal",
+            "Duration": 1.0,
+            "DefaultValue": 0.0,
+            "TargetValue": -1.0
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/input/LookHorizontal",
+            "Duration": 1.0,
+            "DefaultValue": 0.0,
+            "TargetValue": -3.0
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/input/MoveBackward",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 1
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/input/Jump",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 1
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/input/MoveLeft",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 1
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/input/MoveRight",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 1
+          }
+        ]
+      }
+    },
+    "grenade": {
+      "CanNormalViewerExecute": false,
+      "CanSubscriberExecute": false,
+      "SubcriberMinimumMonths": 0,
+      "CanModeratorExecute": false,
+      "CanStreamerExecute": true,
+      "CanVipExecute": false,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 24
+          }
+        ]
+      }
+    },
+    "followtest": {
+      "CanNormalViewerExecute": false,
+      "CanSubscriberExecute": false,
+      "SubcriberMinimumMonths": 0,
+      "CanModeratorExecute": false,
+      "CanStreamerExecute": true,
+      "CanVipExecute": false,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 12
+          }
+        ]
+      }
+    },
+    "subtest": {
+      "CanNormalViewerExecute": false,
+      "CanSubscriberExecute": false,
+      "SubcriberMinimumMonths": 0,
+      "CanModeratorExecute": false,
+      "CanStreamerExecute": true,
+      "CanVipExecute": false,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 13
+          }
+        ]
+      }
+    },
+    "hosttest": {
+      "CanNormalViewerExecute": false,
+      "CanSubscriberExecute": false,
+      "SubcriberMinimumMonths": 0,
+      "CanModeratorExecute": false,
+      "CanStreamerExecute": true,
+      "CanVipExecute": false,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 23
+          }
+        ]
+      }
+    },
+    "bantest": {
+      "CanNormalViewerExecute": false,
+      "CanSubscriberExecute": false,
+      "SubcriberMinimumMonths": 0,
+      "CanModeratorExecute": false,
+      "CanStreamerExecute": true,
+      "CanVipExecute": false,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 22
+          }
+        ]
+      }
+    },
+    "timeouttest": {
+      "CanNormalViewerExecute": false,
+      "CanSubscriberExecute": false,
+      "SubcriberMinimumMonths": 0,
+      "CanModeratorExecute": false,
+      "CanStreamerExecute": true,
+      "CanVipExecute": false,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 21
+          }
+        ]
+      }
+    }
+  },
+  "Rewards": [
+    {
+      "Id": "",
+      "Name": "Throw",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": true,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 1
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 2
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 3
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 4
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 5
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 6
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 7
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 8
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 9
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 10
+          }
+        ]
+      }
+    },
+    {
+      "Id": "",
+      "Name": "Grenade",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 24
+          }
+        ]
+      }
+    },
+    {
+      "Id": "",
+      "Name": "Headpat",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 11
+          }
+        ]
+      }
+    },
+    {
+      "Id": "",
+      "Name": "Ragdoll",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/Ragdoll.Menu",
+            "Duration": 7.0,
+            "DefaultValue": 0,
+            "TargetValue": 1
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/Ragdoll",
+            "Duration": 7.0,
+            "DefaultValue": 0,
+            "TargetValue": 4
+          }
+        ]
+      }
+    },
+    {
+      "Id": "",
+      "Name": "Freeze",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/Ragdoll.Menu",
+            "Duration": 7.0,
+            "DefaultValue": 0,
+            "TargetValue": 1
+          },
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/Ragdoll",
+            "Duration": 7.0,
+            "DefaultValue": 0,
+            "TargetValue": 5
+          }
+        ]
+      }
+    }
+  ],
+  "ExecuteGiftSubsSeperate": false,
+  "Subscriptions": [
+    {
+      "Type": 0,
+      "MinMonths": -1,
+      "MaxMonths": -1,
+      "Tiers": "1000",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 13
+          }
+        ]
+      }
+    },
+    {
+      "Type": 0,
+      "MinMonths": -1,
+      "MaxMonths": -1,
+      "Tiers": "1000",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 13
+          }
+        ]
+      }
+    },
+    {
+      "Type": 0,
+      "MinMonths": -1,
+      "MaxMonths": -1,
+      "Tiers": "2000",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 13
+          }
+        ]
+      }
+    },
+    {
+      "Type": 0,
+      "MinMonths": -1,
+      "MaxMonths": -1,
+      "Tiers": "3000",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 13
+          }
+        ]
+      }
+    },
+    {
+      "Type": 1,
+      "MinMonths": 0,
+      "MaxMonths": 365,
+      "Tiers": "1000",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 20
+          }
+        ]
+      }
+    },
+    {
+      "Type": 1,
+      "MinMonths": 0,
+      "MaxMonths": 365,
+      "Tiers": "1000",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 20
+          }
+        ]
+      }
+    },
+    {
+      "Type": 1,
+      "MinMonths": 0,
+      "MaxMonths": 365,
+      "Tiers": "2000",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 20
+          }
+        ]
+      }
+    },
+    {
+      "Type": 1,
+      "MinMonths": 0,
+      "MaxMonths": 365,
+      "Tiers": "3000",
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 20
+          }
+        ]
+      }
+    }
+  ],
+  "Bits": [
+    {
+      "Name": "Unknown",
+      "MinBits": 1,
+      "MaxBits": 99,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 14
+          }
+        ]
+      }
+    },
+    {
+      "Name": "Unknown",
+      "MinBits": 100,
+      "MaxBits": 999,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 15
+          }
+        ]
+      }
+    },
+    {
+      "Name": "Unknown",
+      "MinBits": 1000,
+      "MaxBits": 4999,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 16
+          }
+        ]
+      }
+    },
+    {
+      "Name": "Unknown",
+      "MinBits": 5000,
+      "MaxBits": 9999,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 17
+          }
+        ]
+      }
+    },
+    {
+      "Name": "Unknown",
+      "MinBits": 10000,
+      "MaxBits": 14999,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 18
+          }
+        ]
+      }
+    },
+    {
+      "Name": "Unknown",
+      "MinBits": 15000,
+      "MaxBits": 1000000,
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 19
+          }
+        ]
+      }
+    }
+  ],
+  "Follows": [
+    {
+      "GlobalDelay": "00:00:00",
+      "UserDelay": "00:00:00",
+      "IsEnabled": true,
+      "ExecuteRandomAction": false,
+      "Actions": {
+        "99332": [
+          {
+            "AddToQueue": true,
+            "Address": "/avatar/parameters/twitch",
+            "Duration": 1.0,
+            "DefaultValue": 0,
+            "TargetValue": 12
+          }
+        ]
+      }
+    }
+  ]
+}

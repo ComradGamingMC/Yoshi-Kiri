@@ -1,0 +1,20 @@
+Film Props by Fooma (@Foomaring)
+
+Install:
+Import VRCFury:
+https://vrcfury.com/download/
+
+Double-click Final_IK_Sub and import all.   Provided Version: 1.93.  Updated releases can be found at: https://github.com/VRLabs/Final-IK-Stub
+
+Place Film Prop Prefab at base of Avatar.
+Duplicate Lights and Chromakey Backdrop as needed.
+
+
+Licensed under MIT 
+
+Cancerspace screen shader by Akaimage
+Updates available at: https://github.com/AkaiMage/VRC-Cancerspace
+
+Final IK Stub by VRLabs
+Updates available at: 
+https://github.com/VRLabs/Final-IK-Stub

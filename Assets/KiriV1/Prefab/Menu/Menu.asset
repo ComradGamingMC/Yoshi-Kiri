@@ -34,3 +34,13 @@ MonoBehaviour:
     subMenu: {fileID: 11400000, guid: 0f40e03d5509de0438cd2e29b3165c75, type: 2}
     subParameters: []
     labels: []
+  - name: ' VRCLens '
+    icon: {fileID: 2800000, guid: 1f325d394a21b9b46abe0102680a51e2, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 250
+    style: 0
+    subMenu: {fileID: 11400000, guid: 89eebf77a0d82054ebfd639cdbe4a706, type: 2}
+    subParameters: []
+    labels: []

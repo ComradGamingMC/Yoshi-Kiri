@@ -1,0 +1,37 @@
+Twitch Integration Installation Guide
+Video Installation:   https://www.youtube.com/watch?v=kibuMFCsdEU
+
+Bot updates are here:
+https://github.com/Killers0992/VRIntegrations/releases/latest
+
+-----------------------------------------
+Notes: Parameters used: 8/128 (Can be re-programmed to use existing VRCEmote)
+Designed for Write-Defaults ON.  However, animations are designed to turn all game objects off within each animation clip, so you can adapt to Write-Deafults OFF as needed.
+
+Unity Installation:
+
+1) Install VRCFury into your project. Easy installation through the VRC Creator Companion.  Instructions here: https://vrcfury.com/download/
+
+2) Import package and drag the [Avatar Stuff/Twitch Interaction.prefab] into the Unity Scene.
+
+3) Place into the root of your avatar.
+
+4) Select [Twitch Interaction->Buffer particles-Move to Head Height] and place it at the height of the avatar head.
+
+5) That's it for Unity setup!
+
+6) Inside VRChat, Under the Quick-menu Options, Navigate to OSC and Enable.  Demonstration here: https://gyazo.com/f0594e7dd041e2040656cb3c4fe1dbd1
+
+----------------------------------------
+Bot Setup:
+The bot will listen for an event, such as a redemption, then sent to VRChat to run the animation using the "twitch" parameter.  You can swap out the animations on your FX controller as needed.
+
+1) Run the bot once, go to view twitch integrations, then select Login.
+
+2) Proceed with obtaining the twitch auth token.
+
+3) Open the VRChat config.json file provided with this package in a text editor.  Select all, then copy all contents to clipboard.
+
+4) Inside the Bot, import config, and paste into the section provided, and confirm import.
+
+3) For setting up Rewards, go to the Rewards tab, and it will detect the rewards tied to your account.  You can then edit those rewards edit a provided Reward, such as Throwing, and use a reward in your channel.  It should detect the reward and allow you to assign that reward.  Repeat as wanted for the other rewards.

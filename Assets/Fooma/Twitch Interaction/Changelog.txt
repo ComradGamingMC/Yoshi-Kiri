@@ -1,0 +1,23 @@
+1.01 - Adjusted null values to 0 on the last few events.
+1.02 - Repackaged the VRLabs Avatar 3.0 Merger.
+1.03 - Major TwtichBot update, oath token revision for redeems/follow recognition, bot auto-update function
+1.04 - Update to subscription handling, further !_test commands
+1.05 - Idle state speed changed to 10 for faster response
+       Remove buffer on transitions to and from idle states for better response, hopefully resolve missed events
+	   Audio sources changed to 3d Spatial Blend to allow non-global sound effects
+	   Toilet Paper Grenade Effect Added
+	   Config updated with new !grenade command and redeem template
+	   Write-Default OFF controller added
+	   Add dummy mask to each layer (helps write-default off compatibility)
+1.06 - Updated Avatar 3.0 Manager for VRChat SDK Compatibility
+       Prop Mesh Optimization
+	   State Reset Layer on Write-Default ON controllers
+	   Adjusted prop animation delay to reduce unintended double-prop events
+1.07 - Removed Masks on FX Layers due to VRCUpdate
+	   Separated Sound and Prop FX to allow multiple props per second
+	   Incorporated new GUI twitch bot
+	   VRCFury Install Option
+
+2.00  - New UI Bot!  
+        Fixed some repeat sounds and particle throws
+        Removed animator merging information, relying upon VRCFury for general installation

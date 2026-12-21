@@ -1,0 +1,283 @@
+===========================================
+  AVRFX  STUDIO  LIGHT  2.0
+  by Atlas VRFX
+  atlasvrfx.gumroad.com
+===========================================
+
+Three fully independent, placeable studio lights for your
+VRChat avatar.
+
+Full documentation (recommended):
+  https://atlasvrfx.gumroad.com/docs
+
+Terms of Service:
+  https://atlasvrfx.gumroad.com/terms
+  (a copy also ships as
+   "Disclaimer and Terms of Service V2.0.txt")
+
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!   UPGRADING FROM STUDIO LIGHT 1.0?  READ THIS FIRST
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Remove version 1.0 COMPLETELY before installing 2.0:
+
+ 1. Remove the 1.0 prefab from your avatar (delete it from
+    the avatar's hierarchy in every scene that uses it).
+
+ 2. Delete the 1.0 folder from your project
+    (Assets/.../Studio Light).
+
+ 3. Install 2.0 and re-upload your avatar.
+
+Running both versions at once can cause the asset to break
+and throw errors, and will clutter your expression menu and
+waste parameter space.
+
+
+----------------------------------------------------------
+ REQUIREMENTS
+----------------------------------------------------------
+
+ - A VRChat avatar project
+ - Requires VRCFury 1.1279.0 or newer
+   (free - vrcfury.com - handles all install wiring)
+ - 23 bits of parameter space
+
+
+----------------------------------------------------------
+ INSTALLATION
+----------------------------------------------------------
+
+ 1. Import the package.
+
+ 2. Pick ONE prefab and drag it onto the ROOT of your
+    avatar in the hierarchy:
+
+    "Atlas VRFX Studio Light V2.0"
+       The full version - all three lights, every feature.
+
+    "LITE - 1 Light"
+       One light, no shape system, smaller menu. Only 19
+       bits of parameter space and faster settings sync.
+       The only prefab that can reach Poor rank.
+
+    "LITE - 3 Lights"
+       All three lights, no shape system. Same 23 bits and
+       Very Poor rank as the full prefab; fewer components
+       and no cookie textures.
+
+    Never install more than one: they share parameters and
+    will conflict.
+
+ 3. Done. VRCFury merges the menus, parameters and animator
+    layers automatically when you upload. No manual setup.
+
+
+----------------------------------------------------------
+ QUICK START
+----------------------------------------------------------
+
+Everything lives in your Action Menu under "AVRFX Light".
+
+Two controls sit at the top of that menu:
+
+ ALL LIGHTS OFF
+   One tap kills the illumination from every light while
+   leaving the stands in place, so you can compare a shot
+   lit and unlit without touching your setup.
+
+ MAKE INVISIBLE
+   Hides the stands and heads but keeps the light itself,
+   for lighting that appears to come from nowhere.
+
+The three lights are labelled Red, Blue and Green so you can
+tell them apart - matching pole stripes, menu icons and menu
+text. The colours are just identifiers: every light can shine
+in any colour you like.
+
+Each light is fully independent:
+
+ SHOW
+   Toggles the light on / off. While on and unlocked, it
+   follows you around.
+
+ LOCK PLACEMENT
+   Freezes the light in the world, right where it stands.
+   Pause still for about a second before you lock, and stay
+   still for a second or two after. That is how other people
+   see it land on the same spot you do. See GOOD TO KNOW.
+
+ POSITION
+   Angle, Height and Rotation radials.
+   FOLLOW ME     - the head tracks you. This one is local
+                   to you: your own view and your own photos
+                   show it tracking smoothly, other players
+                   see the light at its Angle setting. VRChat
+                   can't stream aiming smoothly enough to be
+                   worth it, so it stays clean for you.
+   LOCK AIM      - freezes the aim on the spot you stand.
+   RESET HANDLES - see below.
+
+ LIGHT CONTROL
+   Brightness, Hue, Temperature, Beam Width, Range, Shadows.
+
+ SHAPE
+   8 projection shapes: soft / hard circles, squares,
+   window, dots, ring.
+
+ ANIMATIONS
+   Rainbow, Pulse, Candle Flicker, Strobe, Police, Disco,
+   Lightning, Fireplace, TV Glow, Aurora + a Speed radial.
+
+ SHARING
+   Copy settings between lights, apply to all lights at
+   once, or reset a light.
+
+
+----------------------------------------------------------
+ HANDS-ON ADJUSTMENT (VR)
+----------------------------------------------------------
+
+LOCK THE LIGHT FIRST. The handles only work once Lock
+Placement is on. While a light is unlocked it is still
+following you, so it stays perfectly rigid to keep placement
+precise - there is nothing to grab yet.
+
+Once locked, fine-tune by hand - and friends can make
+adjustments for you too:
+
+ HEIGHT COLLAR (on the pole)
+   Grab and slide to fine-tune the pole height.
+
+ AIM HANDLE (behind the head)
+   Grab to fine-tune the head tilt.
+
+Handles stay where you leave them.
+
+RESET HANDLES (in Position) snaps them back to the menu
+settings. Moving the Height or Angle radial does this
+automatically too, and so does unlocking the light - so
+re-place first, then fine-tune.
+
+
+----------------------------------------------------------
+ GOOD TO KNOW
+----------------------------------------------------------
+
+ - Your settings are SAVED and persist across worlds and
+   restarts - brightness, colour, shape, animation, and so
+   on.
+
+ - The lights themselves always start OFF. Placement does
+   not survive a reload anyway, and loading into a busy
+   world already lit costs everyone around you frames, so
+   you switch them on when you want them. Your settings are
+   still there waiting.
+
+ - When you lock a light, pause still for about a second
+   first, then stay still for a second or two after you
+   click Lock Placement. VRChat freezes the light on each
+   person's view of where you were standing. If you are
+   still moving, their view lags yours and the light sits
+   slightly off for them. Pause, lock, wait: it lands
+   almost exactly where you placed it. Fine-tune with the
+   handles after that if you need to.
+
+ - Settings sync to other players within a few seconds. The
+   kit streams them one at a time over a shared channel
+   rather than giving each its own slot, which is what keeps
+   the parameter cost so low.
+
+ - Lights you have hidden are skipped while streaming, so
+   the fewer lights you have on, the faster your settings
+   reach everyone. One light on syncs about three times
+   faster than all three.
+
+ - Hand adjustments are cleared when you unlock a light,
+   since unlocking means you are repositioning it.
+
+ - PEOPLE WHO JOIN AFTER YOU PLACE A LIGHT WON'T SEE IT.
+   This is deliberate. VRChat gives us no way to tell another
+   player where in the world you put a light - everyone
+   works it out from where you were standing at the moment
+   you locked it. Someone who arrives later never saw that
+   moment, so the light would hang in the wrong place for
+   them, usually floating in front of you.
+   We would rather show them nothing than something wrong.
+   To include them, just unlock and lock again: everyone
+   present, new arrivals included, picks it up correctly.
+   VRChat has announced a feature that should let us sync
+   placement properly, and we intend to use it when it
+   ships.
+
+ - Hand-adjusted poses and locked placements are per-session:
+   after an avatar reset, re-place with Show > Lock. It takes
+   seconds.
+
+ - PERFORMANCE RANK: VRChat counts every Light component,
+   including disabled ones, and its limit for a Poor rank is
+   a single light. So expect:
+     "LITE - 1 Light"  ->  Poor at best
+     any 3-light prefab ->  Very Poor
+   That is simply how VRChat rates real lights - it applies
+   to any avatar carrying them. Realtime lights are also
+   genuinely costly, so be considerate in crowded instances.
+   If rank matters to you, use "LITE - 1 Light" - it is the
+   only prefab that reaches Poor.
+
+ - LITE prefabs: "LITE - 1 Light" and "LITE - 3 Lights"
+   sit next to the full prefab - see INSTALLATION above,
+   and "About LITE.txt" (inside Internal > "AVRFX Studio
+   Light 2.0 - LITE") for the full rundown.
+
+
+----------------------------------------------------------
+ TROUBLESHOOTING
+----------------------------------------------------------
+
+ A friend's light is a little off from yours?
+   Stand still for about a second, lock, then stay still
+   for a second or two. Unlock and lock again if you
+   already locked while moving.
+
+ Can't grab the handles?
+   VRChat Settings > Avatar Interactions > Self Interaction
+   must be allowed.
+
+ Menu items missing after upload?
+   Make sure VRCFury is installed and up to date, then
+   re-upload.
+
+ Out of parameter space?
+   The kit needs 23 bits free. If your avatar is already
+   full, VRCFury's "Parameter Compressor" component can
+   fit more than VRChat's usual 256-bit limit:
+   vrcfury.com/components/other#parameter-compressor-beta
+
+
+----------------------------------------------------------
+ SUPPORT
+----------------------------------------------------------
+
+ Documentation:
+   https://atlasvrfx.gumroad.com/docs
+
+ Discord:
+   https://atlasvrfx.gumroad.com/discord
+
+ Store / product page (reviews live here too):
+   https://atlasvrfx.gumroad.com/l/PlaceableStudioLight
+
+ On first import, Unity also shows a short thank-you window
+ with those same links. You can reopen it anytime from
+ Tools > Atlas VRFX > Studio Light 2.0 > Show Welcome Window.
+
+ License terms, and a photosensitivity notice covering the
+ flashing animations, are in
+ "Disclaimer and Terms of Service V2.0.txt", and online at
+ https://atlasvrfx.gumroad.com/terms
+
+ Version 2.0.0 (2026-09-04) - see VERSION.txt
+
+===========================================

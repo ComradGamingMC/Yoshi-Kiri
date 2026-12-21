@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: L2 Control
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: <b>Brightness</b>
+    icon: {fileID: 2800000, guid: e6beea9c5377fcfb5b22efb4e52e4380, type: 3}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: AVRFX/L2Bright
+    labels: []
+  - name: <b>Hue</b>
+    icon: {fileID: 2800000, guid: 92bf2f442c78a63047f5e01bc654a399, type: 3}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: AVRFX/L2Hue
+    labels: []
+  - name: <b>Temperature</b>
+    icon: {fileID: 2800000, guid: 420370c1d7ecd6f3a15110d5cb1d565d, type: 3}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: AVRFX/L2Temp
+    labels: []
+  - name: Beam <b>Width</b>
+    icon: {fileID: 2800000, guid: a0e01a61ac6dbe31cabe280df1c04bde, type: 3}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: AVRFX/L2FOV
+    labels: []
+  - name: Light <b>Range</b>
+    icon: {fileID: 2800000, guid: b56b0d087f805b3a1dd65673307c4871, type: 3}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: AVRFX/L2Range
+    labels: []
+  - name: <b>Shadows</b>
+    icon: {fileID: 2800000, guid: 238ce22e3428e58815c8d943d8023b62, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L2Shadow
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

@@ -1,0 +1,42 @@
+AVRFX Studio Light 2.0 - LITE
+==============================
+
+Slimmed-down editions of the studio light for when avatar
+parameter space or performance budget is tight. The LITE
+prefabs sit at the top of the product folder, next to the
+full prefab - this folder holds their internal assets.
+
+ - "LITE - 1 Light"  : one placeable light.
+   19 bits of parameter space (full version: 23), and with
+   only one light to sync, remote players see your settings
+   land faster than on the three-light prefabs. Because
+   VRChat allows one light at a Poor rank, this is the ONLY
+   prefab in the pack that can rank better than Very Poor.
+
+ - "LITE - 3 Lights" : all three lights.
+   Same 23 bits as the full version, and the same Very Poor
+   rank (any avatar with 2+ lights is Very Poor). What it
+   does save is component count and texture memory: one
+   light component per rig instead of eight, and no cookie
+   textures loaded.
+
+IMPORTANT: use ONE prefab on an avatar - full version OR one
+LITE edition, never more than one at a time. They share the
+same parameter names and will conflict.
+
+What LITE leaves out, by design:
+
+ - No shape system: the beam is a plain spotlight with an
+   empty cookie slot. The Shape menu is gone entirely -
+   LITE menus never contain buttons that do nothing.
+ - "LITE - 1 Light" also drops the Light 1/2/3 folders
+   (controls sit directly under AVRFX Light) and the Sharing
+   menu. Make Invisible sits inline in that flat menu rather
+   than in a folder of its own.
+
+Everything else carries over from the full version:
+placement and locking, grab handles, Follow Me / Lock Aim,
+colors, temperature, beam width and range, animations, and
+network syncing.
+
+Install is the same: drag ONE prefab onto your avatar root.

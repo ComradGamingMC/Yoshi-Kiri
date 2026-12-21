@@ -1,0 +1,205 @@
+===========================================
+  AVRFX  STUDIO  LIGHT  2.0
+  Disclaimer and Terms of Service
+  Version 2.0 - 4 September 2026
+===========================================
+
+Online copy (same terms):
+  https://atlasvrfx.gumroad.com/terms
+
+Setup and controls:
+  https://atlasvrfx.gumroad.com/docs
+
+By purchasing and/or downloading the "Atlas VRFX Studio
+Light 2.0" digital asset ("the Asset"), you agree to the
+following terms and conditions.
+
+
+----------------------------------------------------------
+ 1. OWNERSHIP
+----------------------------------------------------------
+
+The Asset is the intellectual property of Atlas VRFX, and
+all rights not expressly granted herein are reserved. No
+ownership rights are transferred to you upon purchase or
+download of the Asset.
+
+
+----------------------------------------------------------
+ 2. LICENSE
+----------------------------------------------------------
+
+Atlas VRFX grants you a limited, non-exclusive,
+non-transferable license to use the Asset on VRChat avatars
+that you own and upload yourself.
+
+The license covers ONE PERSON. Everyone who uses the Asset
+needs their own - including every member of a studio, team
+or production. Shared, team and household licenses are not
+offered.
+
+
+----------------------------------------------------------
+ 3. WHAT YOU MAY DO - INCLUDING COMMERCIALLY
+----------------------------------------------------------
+
+Earning money from content that SHOWS the light is fine.
+You may:
+
+ - Record, stream, publish and monetise images and video of
+   the Asset as it appears in VRChat, including sponsored
+   and brand content.
+
+ - Use the Asset as your lighting while providing paid
+   photography or videography services in VRChat.
+
+ - Sell prints, edits and commissioned images or video
+   containing the Asset, as captured in VRChat.
+
+ - Wear the Asset on your own avatar at paid events, club
+   nights and performances.
+
+ - Modify the Asset for your own needs. You may not
+   distribute or resell a modified version: every
+   restriction in section 4 applies to a modified copy
+   exactly as to the original.
+
+
+----------------------------------------------------------
+ 4. WHAT YOU MAY NOT DO
+----------------------------------------------------------
+
+The line is simple: the Asset itself never reaches anyone
+else. You may not:
+
+ - Share, send, copy or give the Asset to anyone else, in
+   whole or in part, free or paid, for any reason.
+
+ - Redistribute or sublicense the Asset to third parties.
+
+ - Reupload, distribute or sell the Asset, original or
+   modified, on any platform or marketplace without prior
+   written consent from Atlas VRFX.
+
+ - Install the Asset on anyone else's avatar or project,
+   paid or unpaid. If you set it up for someone, they must
+   own a license and the work must use their copy.
+
+ - Include the Asset in an avatar, base, kit or bundle that
+   you sell, gift or pass on to anyone.
+
+ - Upload the Asset on an avatar that is public, has
+   "Allow Cloning" enabled, or sits on an avatar pedestal -
+   anything that lets other people wear it.
+
+ - Use the Asset in a VRChat world.
+
+ - Use the Asset outside VRChat - in any other game, engine
+   or project, including renders, films and animations made
+   elsewhere.
+
+ - Use any part of the Asset on its own - model, textures,
+   gobo images, materials, animations or animator - in
+   other work.
+
+ - Use the Asset in any way that infringes the intellectual
+   property rights of Atlas VRFX or any third party.
+
+
+----------------------------------------------------------
+ 5. BRANDING AND PROMOTIONAL MATERIAL
+----------------------------------------------------------
+
+The "Atlas VRFX" name, the AVRFX logo - including the one
+on the Asset's model - and all promotional material such as
+renders, trailers and store imagery remain the property of
+Atlas VRFX and are not licensed to you. Beyond the Asset
+simply appearing as it does out of the box, you may not use
+them to promote, label or represent your own products,
+services or content.
+
+
+----------------------------------------------------------
+ 6. HEALTH AND SAFETY - PHOTOSENSITIVITY
+----------------------------------------------------------
+
+Several of the Asset's animations flash, strobe or change
+colour rapidly - in particular "Strobe", "Police", "Disco"
+and "Lightning".
+
+Flashing light can trigger seizures, migraines, nausea or
+disorientation in people with photosensitive epilepsy or
+similar sensitivities, including people with no previous
+history. Use these effects with care around others in
+shared spaces, and stop immediately if anyone present feels
+unwell.
+
+You are responsible for how you use them around other
+people. Atlas VRFX accepts no liability for any discomfort,
+injury or medical episode arising from their use or misuse.
+
+
+----------------------------------------------------------
+ 7. TECHNICAL DISCLAIMER
+----------------------------------------------------------
+
+The Asset depends on VRChat, the VRChat SDK and VRCFury,
+all made by third parties and subject to change. Atlas VRFX
+cannot guarantee the Asset will keep working if those
+platforms or tools change.
+
+Real-time lights carry a cost: an avatar using the Asset is
+rated Poor or Very Poor by VRChat's avatar performance
+ranking system, and some players choose not to display
+avatars at those ranks. That is expected, not a defect -
+see READ ME.txt.
+
+The Asset is for PC avatars; VRChat does not permit light
+components on Quest / Android avatars.
+
+
+----------------------------------------------------------
+ 8. NO WARRANTY AND LIMITATION OF LIABILITY
+----------------------------------------------------------
+
+The Asset is provided "as is" without any warranty, express
+or implied. Atlas VRFX makes no representations or
+warranties regarding its accuracy, reliability, or
+suitability for any particular purpose.
+
+In no event shall Atlas VRFX be liable for any direct,
+indirect, incidental, special, or consequential damages
+arising out of the use or inability to use the Asset, even
+if advised of the possibility of such damages.
+
+
+----------------------------------------------------------
+ 9. TERMINATION
+----------------------------------------------------------
+
+This license is effective until terminated by Atlas VRFX.
+Atlas VRFX reserves the right to terminate this license at
+any time without notice if you fail to comply with any term
+herein.
+
+
+----------------------------------------------------------
+ ACKNOWLEDGEMENT
+----------------------------------------------------------
+
+By purchasing and/or downloading the Asset, you acknowledge
+that you have read, understood, and agree to be bound by
+these terms. If you do not agree, you are not authorized to
+use the Asset.
+
+Inquiries and permission requests:
+  Discord:  https://atlasvrfx.gumroad.com/discord
+  Product:  https://atlasvrfx.gumroad.com/l/PlaceableStudioLight
+  Terms:    https://atlasvrfx.gumroad.com/terms
+  Docs:     https://atlasvrfx.gumroad.com/docs
+
+Atlas VRFX may update these terms at any time without
+prior notice. Purchasing customers will be notified by
+email of any change to the license terms.
+
+===========================================

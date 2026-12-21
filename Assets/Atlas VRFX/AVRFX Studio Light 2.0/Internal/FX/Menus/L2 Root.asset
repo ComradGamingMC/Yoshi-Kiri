@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: L2 Root
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 0}
+  controls:
+  - name: <color=#548CF0><b>Show
+    icon: {fileID: 2800000, guid: 23e6073064fadf659b8e12e80895eb12, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L2Show
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: <b>Lock</b> Placement
+    icon: {fileID: 2800000, guid: 6362ac18afe21cee6d3579b02bb74011, type: 3}
+    type: 102
+    parameter:
+      name: AVRFX/L2Lock
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Position
+    icon: {fileID: 2800000, guid: ca0f1602a67415be9efc088e59d89e50, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 28c6bab407373e8b13b81207775274fd, type: 2}
+    subParameters: []
+    labels: []
+  - name: Light Control
+    icon: {fileID: 2800000, guid: e6beea9c5377fcfb5b22efb4e52e4380, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: fc9ef9023e8bb7bfe6e9e1d68ecf8dc0, type: 2}
+    subParameters: []
+    labels: []
+  - name: Shape
+    icon: {fileID: 2800000, guid: 3cd22f70d5241febe778ddfd92c6a016, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: d3c966da9008a3b9acc741c5e2c9cccd, type: 2}
+    subParameters: []
+    labels: []
+  - name: Animations
+    icon: {fileID: 2800000, guid: 2b025155c7226b9dd75280a6d23d0acb, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 35a44f972cd31f33fc15c41278bdcc10, type: 2}
+    subParameters: []
+    labels: []
+  - name: Sharing
+    icon: {fileID: 2800000, guid: d07e0c1c782809f3ac0a747a0257829f, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: af78280af5e51b4e0beb86173503b88a, type: 2}
+    subParameters: []
+    labels: []
