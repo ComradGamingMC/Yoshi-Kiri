@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Body
-  m_Shader: {fileID: 4800000, guid: 625539a17130a1f4099f920b7f12e425, type: 3}
+  m_Shader: {fileID: 4800000, guid: 17c7ff5b8c4acf44f968cca36386ab02, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -32,6 +32,8 @@ Material:
     OriginalShader: .poiyomi/Old Versions/9.3/Poiyomi Toon
     OriginalShaderGUID: 9444ce77bf4418748b1e8591b9d97f85
     RenderType: Opaque
+    _EmissionStrengthAnimated: 1
+    _LightingMinLightBrightnessAnimated: 1
     _stripped_tex__ClothDFG: 76d65cbce584df7449699fb8406f60ea
     _stripped_tex__DistortionFlowTexture: 07f0a54a3a4e7754eabc8ced70d7b30c
     _stripped_tex__DistortionFlowTexture1: 70cd704e7a9550241b8a8b51fffc1a68
@@ -88,7 +90,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 19e185919cbc3f74eb5f3bcd3fdaa81b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _ClearCoatFallback:
@@ -196,7 +198,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _EmissionMask:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: a919dc6777a292949bcb46c7ba59545a, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _EmissionMask1:
@@ -1255,7 +1257,7 @@ Material:
     - _EmissionCenterOutEnabled1: 0
     - _EmissionCenterOutEnabled2: 0
     - _EmissionCenterOutEnabled3: 0
-    - _EmissionCenterOutSpeed: 5
+    - _EmissionCenterOutSpeed: -5
     - _EmissionCenterOutSpeed1: 5
     - _EmissionCenterOutSpeed2: 5
     - _EmissionCenterOutSpeed3: 5
@@ -1264,7 +1266,7 @@ Material:
     - _EmissionColor3ThemeIndex: 0
     - _EmissionColorThemeIndex: 0
     - _EmissionFallbackHelp: 0
-    - _EmissionFluorescence: 0
+    - _EmissionFluorescence: 0.5
     - _EmissionFluorescence1: 0
     - _EmissionFluorescence2: 0
     - _EmissionFluorescence3: 0
@@ -1865,7 +1867,7 @@ Material:
     - _LightingWrappedNormalization: 0
     - _LightingWrappedWrap: 0
     - _LineColorThemeIndex: 0
-    - _LineWidth: 0.1
+    - _LineWidth: 0.003
     - _LookAtAlphaAlpha: 1
     - _LookAtAlphaMaskEnabled: 0
     - _LookAtAlphaTargetUp: 0
@@ -2200,7 +2202,7 @@ Material:
     - _OutlineRimLightBlend: 0
     - _OutlineSaturation: 1
     - _OutlineShadowStrength: 0
-    - _OutlineSpace: 1
+    - _OutlineSpace: 0
     - _OutlineSrcBlend: 1
     - _OutlineSrcBlendAlpha: 1
     - _OutlineStencilBackCompareFunction: 8
@@ -2930,7 +2932,7 @@ Material:
     - footer_website: 0
     - footer_youtube: 0
     - m_AudioLinkCategory: 0
-    - m_OutlineCategory: 0
+    - m_OutlineCategory: 1
     - m_end_ALDecalSpectrum: 0
     - m_end_ALVolumeColor: 0
     - m_end_Alpha: 0
@@ -3071,7 +3073,7 @@ Material:
     - m_end_videoEffects: 0
     - m_end_voronoi: 0
     - m_end_voronoiRandom: 0
-    - m_lightingCategory: 0
+    - m_lightingCategory: 1
     - m_mainCategory: 1
     - m_modifierCategory: 0
     - m_renderingCategory: 0
@@ -3145,7 +3147,7 @@ Material:
     - m_start_PPAnimations: 0
     - m_start_PathAudioLink: 0
     - m_start_PoiGlobalCategory: 0
-    - m_start_PoiLightData: 0
+    - m_start_PoiLightData: 1
     - m_start_PoiPostProcessingCategory: 0
     - m_start_PoiShading: 0
     - m_start_PoiUVCategory: 0
@@ -3169,7 +3171,7 @@ Material:
     - m_start_VoronoiAudioLink: 0
     - m_start_WorldAOBlocker: 0
     - m_start_alphaBlending: 0
-    - m_start_audioLink: 0
+    - m_start_audioLink: 1
     - m_start_audioLinkOverrides: 0
     - m_start_backFace: 0
     - m_start_backlight: 0
@@ -3185,7 +3187,7 @@ Material:
     - m_start_emission1Options: 0
     - m_start_emission2Options: 0
     - m_start_emission3Options: 0
-    - m_start_emissionOptions: 0
+    - m_start_emissionOptions: 1
     - m_start_flipBook: 0
     - m_start_glitter: 0
     - m_start_internalparallax: 0
@@ -3521,7 +3523,7 @@ Material:
     - s_start_EmissionCenterOut1: 0
     - s_start_EmissionCenterOut2: 0
     - s_start_EmissionCenterOut3: 0
-    - s_start_EmissionHueShift0: 0
+    - s_start_EmissionHueShift0: 1
     - s_start_EmissionHueShift1: 0
     - s_start_EmissionHueShift2: 0
     - s_start_EmissionHueShift3: 0
@@ -3944,7 +3946,7 @@ Material:
     - _LightingShadowMasksPan: {r: 0, g: 0, b: 0, a: 0}
     - _LightingWrappedColor: {r: 1, g: 1, b: 1, a: 1}
     - _LightngForcedDirection: {r: 0, g: 0, b: 0, a: 1}
-    - _LineColor: {r: 0, g: 0, b: 0, a: 1}
+    - _LineColor: {r: 0.22745098, g: 0.7882353, b: 0.078431375, a: 1}
     - _LookAtAlphaDistanceFalloff: {r: 0, g: 0, b: 0, a: 0}
     - _LookAtAlphaFoV: {r: 0, g: 0, b: 0, a: 0}
     - _LookAtAlphaForwardDirection: {r: 0, g: 0, b: 1, a: 1}
