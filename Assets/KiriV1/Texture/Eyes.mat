@@ -34,6 +34,10 @@ Material:
     OriginalShaderGUID: 9444ce77bf4418748b1e8591b9d97f85
     RenderType: TransparentCutout
     _LightingMinLightBrightnessAnimated: 1
+    _PPEmissionMultiplierAnimated: 1
+    _PPFinalColorMultiplierAnimated: 1
+    _PPLightingAdditionAnimated: 1
+    _PPLightingMultiplierAnimated: 1
   disabledShaderPasses: []
   m_LockedProperties: 
   m_SavedProperties:
@@ -3089,7 +3093,7 @@ Material:
     - m_end_voronoiRandom: 0
     - m_lightingCategory: 1
     - m_mainCategory: 1
-    - m_modifierCategory: 0
+    - m_modifierCategory: 1
     - m_renderingCategory: 0
     - m_specialFXCategory: 1
     - m_start_ALDecalSpectrum: 0
@@ -3158,11 +3162,11 @@ Material:
     - m_start_OutlineStencil: 0
     - m_start_OutlineStencilPassBackOptions: 0
     - m_start_OutlineStencilPassFrontOptions: 0
-    - m_start_PPAnimations: 0
+    - m_start_PPAnimations: 1
     - m_start_PathAudioLink: 0
     - m_start_PoiGlobalCategory: 0
     - m_start_PoiLightData: 1
-    - m_start_PoiPostProcessingCategory: 0
+    - m_start_PoiPostProcessingCategory: 1
     - m_start_PoiShading: 0
     - m_start_PoiUVCategory: 0
     - m_start_RGBMask: 0
