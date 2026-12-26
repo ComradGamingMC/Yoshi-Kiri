@@ -154,6 +154,7 @@
     <None Include="Assets\KiriV1\GoGo\GoModel\GoBone\GoAvatarMaterials\OptimizedShaders\GoAvatarBack\Poiyomi.shader" />
     <None Include="Assets\Fooma\Film Props\Assets\Shader and Materials\Cancerspace\Cancerfree.shader" />
     <None Include="Assets\_LockedShaderCache\poiyomi_Old Versions_9.3_Poiyomi Toon\62f8014d9c19bd70473ffc60a5713f0b\Poiyomi Toon.shader" />
+    <None Include="Assets\_LockedShaderCache\poiyomi_Old Versions_9.3_Poiyomi Toon\5d0ad61b1c267e7ffabdc176bf536e1e\Poiyomi Toon.shader" />
     <None Include="Assets\csc.rsp" />
     <None Include="Assets\_LockedShaderCache\poiyomi_Old Versions_9.3_Poiyomi Toon\7a3b93519f25c2e9d1b07255168716f9\Poiyomi Toon.shader" />
     <None Include="Assets\_LockedShaderCache\poiyomi_Old Versions_9.3_Poiyomi Toon\39d9404611b06bd58a042fac6d364b51\Poiyomi Toon.shader" />
